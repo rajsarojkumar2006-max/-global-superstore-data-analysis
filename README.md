@@ -30,4 +30,3 @@ This project analyzes the Global Superstore dataset using Microsoft Excel to und
 ## Author
 Rajkumar Saroj
 
-BSc Data Science Student
